@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Function Concepts</title>
+</head>
+<body>
+
+<h2>JavaScript Function Demonstration</h2>
+
+<button onclick="showResult()">Click to Execute</button>
+
+<script>
+
+// ------------------------------
+// USER-DEFINED FUNCTION
+// ------------------------------
+
+// Function to greet a user
+function greetUser(name) {
+    return "Hello, " + name + "!";
+}
+
+// Function to add two numbers
+function addNumbers(a, b) {
+    return a + b;
+}
+
+
+// ------------------------------
+// STANDARD (BUILT-IN) FUNCTIONS
+// ------------------------------
+
+function showResult() {
+
+    // Calling user-defined functions
+    let greeting = greetUser("Subathra");
+    let sum = addNumbers(10, 20);
+
+    // Using standard JavaScript functions
+    let randomNumber = Math.random();       // Generates random number
+    let roundedValue = Math.round(4.7);    // Rounds number
+    let currentDate = new Date();          // Current date and time
+    let upperText = "mca student".toUpperCase();  // Converts to uppercase
+    let numberConvert = parseInt("100");   // Converts string to number
+
+    // Displaying results
+    document.write("<p>" + greeting + "</p>");
+    document.write("<p>Sum: " + sum + "</p>");
+    document.write("<p>Random Number: " + randomNumber + "</p>");
+    document.write("<p>Rounded Value: " + roundedValue + "</p>");
+    document.write("<p>Current Date: " + currentDate + "</p>");
+    document.write("<p>Uppercase Text: " + upperText + "</p>");
+    document.write("<p>Converted Number: " + numberConvert + "</p>");
+}
+
+</script>
+
+</body>
+</html>

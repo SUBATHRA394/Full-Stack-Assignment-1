@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+        }
+        .container {
+            width: 600px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+        button {
+            background: blue;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+        footer {
+            text-align: center;
+            margin-top: 10px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Student Registration Form</h1>
+    <p><span>Fill all the details carefully</span></p>
+    <hr>
+</header>
+
+<div class="container">
+<form>
+
+<fieldset>
+<legend>Personal Details</legend>
+
+<label>Full Name:</label><br>
+<input type="text" placeholder="Enter your name"><br><br>
+
+<label>Email:</label><br>
+<input type="email" placeholder="Enter your email"><br><br>
+
+<label>Password:</label><br>
+<input type="password"><br><br>
+
+<label>Gender:</label><br>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female<br><br>
+
+<label>Course:</label><br>
+<select>
+    <option>MCA</option>
+    <option>MBA</option>
+    <option>BCA</option>
+</select><br><br>
+
+<label>Address:</label><br>
+<textarea rows="3" cols="30"></textarea><br><br>
+
+<label>Date of Birth:</label><br>
+<input type="date"><br><br>
+
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+
+</fieldset>
+
+</form>
+</div>
+
+<hr>
+
+<footer>
+    <p>&copy; 2026 Student Portal</p>
+</footer>
+
+</body>
+</html>
